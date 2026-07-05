@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "autooffhand",
+	"version": "${version}",
+	"name": "AutoOffhand",
+	"description": "เอา Totem of Undying ไปใส่มือซ้าย (offhand) ให้อัตโนมัติทุกครั้งที่เปิดกระเป๋า (กด E)",
+	"authors": [
+		"Me!"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.autototem.AutoTotemMod"
+		],
+		"client": [
+			"com.autototem.AutoTotemClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
